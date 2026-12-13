@@ -24,6 +24,14 @@ The main objectives of my project are:
 - Connect Python to PostgreSQL.
 - Retrieve and display database records using Python.
 
+## Installation
+
+1. Install Python.
+2. Install PostgreSQL.
+3. Install project dependencies:
+
+pip install -r requirements.txt
+
 ## 3. Technologies and Tools Used
 
 I used the following technologies and tools to develop this project:
